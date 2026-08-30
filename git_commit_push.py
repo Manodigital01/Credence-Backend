@@ -1,6 +1,8 @@
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 def run_command(cmd):
     """Run a command and return the result"""
     print(f"Running: {cmd}")
